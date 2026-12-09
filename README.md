@@ -33,6 +33,7 @@
 | [`unitree-g1-go2w-preflight`](unitree-g1-go2w-preflight/) | 在任何真机运动前，用只读优先证据门核验 G1、Go2、Go2W 的网络、状态新鲜度、固件/模式/控制权、Nav2 与机械臂集成。 | 询问宇树机器人联调、上机前检查、SDK/ROS 2 排障或直接使用 `$unitree-g1-go2w-preflight`。 |
 | [`g1-controller-temperature-evidence`](g1-controller-temperature-evidence/) | 离线比较 GEAR-SONIC G1 两组 CSV 日志的温升斜率、估算力矩 RMS、关节速度 RMS 与策略动作波动，输出证据门而非根因结论。 | 询问 G1 控制器高温、GEAR-SONIC 日志 A/B、调参前后证据，或直接使用 `$g1-controller-temperature-evidence`。 |
 | [`inspection-robot-api-acceptance`](inspection-robot-api-acceptance/) | 把巡检机器人 HTTP/ROS 2 接口、数据语义、故障恢复、培训、维保和试运行要求写成可追溯验收证据。 | 询问巡检机器人系统对接、API 合同、交付验收、维保排障或直接使用 `$inspection-robot-api-acceptance`。 |
+| [`humanoid-locomotion-eval`](humanoid-locomotion-eval/) | 人形机器人运控三轨开训前对齐与 Sim2Sim / Sim2Real 分档验收规范（覆盖 G1 29-DoF / R1 24-DoF / RPO 23-DoF），包含盲走、相机/激光雷达感知（含窄楼梯与最高 30 cm 高台阶）及 SuperMimic 常规舞蹈/后空翻/俯仰双分支倒地起身三套专项标准与通用 Gate 0/S/V。 | 询问人形运控开训对齐、策略导出 ONNX / MuJoCo Sim2Sim 验收、盲走/感知/SuperMimic 跳舞·后空翻·起身评测，或直接使用 `$humanoid-locomotion-eval`。 |
 
 ## 目录约定
 
